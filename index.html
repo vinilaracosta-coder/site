@@ -3,6 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#FAF7F2">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <title>Vinícius Lara | Psicanálise</title>
 <meta name="description" content="Psicanalista e historiador. Pós-doutorando em Psicologia Clínica pela USP. Fundador do Círculo de Estudos Psicanalíticos de Juiz de Fora.">
 <link rel="canonical" href="https://viniciuslara.com/">
@@ -138,6 +140,35 @@ h2{line-height:1.15!important}
   .js .revela{opacity:1;transform:none}
 }
 </style>
+
+<style>
+.yt-play{position:absolute;left:50%;top:50%;width:64px;height:64px;margin:-32px 0 0 -32px;border-radius:999px;background:rgba(255,255,255,.92);display:flex;align-items:center;justify-content:center;box-shadow:0 8px 24px -8px rgba(0,0,0,.45);transition:transform .3s var(--ease)}
+.yt:hover .yt-play{transform:scale(1.08)}
+.yt::after{content:"";position:absolute;inset:0;background:rgba(35,48,43,.18);transition:background .3s}
+.yt:hover::after{background:rgba(35,48,43,.05)}
+.wa-flutuante{display:none}
+@media (max-width: 760px){
+  /* leitura e toque */
+  p[style*="font-size: 12px"],span[style*="font-size: 12px"]{font-size:13px!important}
+  #videos a[href*="youtube.com/watch"]{display:inline-block;padding:10px 0 4px}
+  #contato a,.navlinks a{min-height:44px}
+  #producao > p a{display:inline-block;padding:6px 0}
+  /* foto do topo mais baixa, para o conteúdo aparecer antes */
+  #inicio img{aspect-ratio:1 / 1!important;object-position:50% 22%!important}
+  /* cartões em faixa deslizante: menos rolagem */
+  #pesquisa [style*="display: grid"],#videos [style*="display: grid"],#cursos [style*="display: grid"]{display:flex!important;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px!important;margin:0 -20px;padding:6px 20px 18px;scroll-padding-left:20px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+  #pesquisa [style*="display: grid"]::-webkit-scrollbar,#videos [style*="display: grid"]::-webkit-scrollbar,#cursos [style*="display: grid"]::-webkit-scrollbar{display:none}
+  #pesquisa [style*="display: grid"] > *,#videos [style*="display: grid"] > *,#cursos [style*="display: grid"] > *{flex:0 0 84%;scroll-snap-align:start}
+  .deslize{display:flex;align-items:center;gap:8px;margin:-4px 0 0;font-size:13px;font-weight:700;color:#8A5F1E}
+  .deslize i{display:flex;gap:5px}
+  .deslize i b{width:7px;height:7px;border-radius:9px;background:#D9CDB8;transition:background .3s,width .3s}
+  .deslize i b.on{background:#8A5F1E;width:18px}
+  /* WhatsApp flutuante */
+  .wa-flutuante{display:flex;position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom));z-index:60;width:56px;height:56px;border-radius:999px;align-items:center;justify-content:center;background:#2E4A3A;color:#fff;box-shadow:0 12px 28px -10px rgba(35,48,43,.7);opacity:0;transform:translateY(16px) scale(.9);pointer-events:none;transition:opacity .35s var(--ease),transform .35s var(--ease)}
+  .wa-flutuante.mostra{opacity:1;transform:none;pointer-events:auto}
+}
+@media (min-width: 761px){.deslize{display:none}}
+</style>
 </head>
 <body>
 <div style="font-family: 'Nunito Sans', system-ui, sans-serif; color: #23302B; background: #FAF7F2; line-height: 1.65; font-size: 16px">
@@ -169,7 +200,7 @@ h2{line-height:1.15!important}
 <a href="#tafreud" style="border: 1.5px solid #2E4A3A; color: #2E4A3A; text-decoration: none; padding: 12.5px 24px; border-radius: 999px; font-weight: 700">Ouvir o Tá Freud!</a>
 </div>
 </div>
-<img src="img/vinicius-lara.jpg" alt="Foto de Vinícius Lara" style="flex: 0 1 380px; display: block; width: 100%; max-width: 380px; aspect-ratio: 4 / 5; border-radius: 12px; object-fit: cover; object-position: 50% 30%">
+<img src="img/vinicius-lara.jpg" alt="Foto de Vinícius Lara" fetchpriority="high" decoding="async" style="flex: 0 1 380px; display: block; width: 100%; max-width: 380px; aspect-ratio: 4 / 5; border-radius: 12px; object-fit: cover; object-position: 50% 30%">
 </section>
 
 <section style="background: #2E4A3A; color: #FAF7F2">
@@ -227,7 +258,7 @@ h2{line-height:1.15!important}
 <a href="https://open.spotify.com/show/3hhZ9st4AKBFO1FrpFAyiL" target="_blank" rel="noopener" style="align-self: flex-start; background: #E0C08A; color: #23302B; text-decoration: none; padding: 12px 22px; border-radius: 999px; font-weight: 700">Ouvir os episódios ↗</a>
 </div>
 <div style="background: #F1EBE0; border-radius: 20px; overflow: hidden; display: flex; flex-direction: column">
-<img src="img/deslocamentos-banner.jpg" alt="Banner do Deslocamentos, por Vinícius Lara" style="display: block; width: 100%; aspect-ratio: 5 / 1; object-fit: cover; object-position: left center">
+<img src="img/deslocamentos-banner.jpg" loading="lazy" decoding="async" alt="Banner do Deslocamentos, por Vinícius Lara" style="display: block; width: 100%; aspect-ratio: 5 / 1; object-fit: cover; object-position: left center">
 <div style="padding: 32px 40px 40px; display: flex; flex-direction: column; gap: 14px; flex-grow: 1">
 <p style="margin: 0; font-size: 13px; letter-spacing: 0.12em; text-transform: uppercase; color: #8A5F1E; font-weight: 700">Newsletter · Substack</p>
 <h2 style="margin: 0; font-size: 40px; line-height: 1.1">Deslocamentos</h2>
@@ -243,7 +274,7 @@ h2{line-height:1.15!important}
 <h2 style="margin: 0 0 36px; font-size: 40px">Conteúdo disponível no YouTube</h2>
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 24px">
 <div style="display: flex; flex-direction: column; background: #FFFFFF; border: 1px solid #E6DFD3; border-radius: 16px; overflow: hidden; color: #23302B; text-decoration: none">
-<div style="position: relative; aspect-ratio: 16 / 9; background: #23302B"><iframe src="https://www.youtube-nocookie.com/embed/ycFUKLiT1Dk" title="Da hipnose à associação livre" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin" style="position: absolute; inset: 0; width: 100%; height: 100%; border: 0"></iframe></div>
+<div style="position: relative; aspect-ratio: 16 / 9; background: #23302B"><button type="button" class="yt" data-id="ycFUKLiT1Dk" data-titulo="Da hipnose à associação livre" aria-label="Reproduzir o vídeo: Da hipnose à associação livre" style="position: absolute; inset: 0; width: 100%; height: 100%; border: 0; padding: 0; cursor: pointer; background: #23302B"><img src="img/yt-ycFUKLiT1Dk.jpg" alt="" loading="lazy" decoding="async" style="width: 100%; height: 100%; object-fit: cover; display: block"><span class="yt-play" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24"><path d="M8 5v14l11-7z" fill="#2E4A3A"/></svg></span></button></div>
 <div style="padding: 20px 22px 24px; display: flex; flex-direction: column; gap: 6px">
 <span style="font-size: 12px; letter-spacing: 0.1em; text-transform: uppercase; color: #8A5F1E; font-weight: 700">Curso de Inverno · Aula 01</span>
 <span style="font-family: 'Lora', Georgia, serif; font-size: 20px; line-height: 1.35">Da hipnose à associação livre</span>
@@ -251,7 +282,7 @@ h2{line-height:1.15!important}
 </div>
 </div>
 <div style="display: flex; flex-direction: column; background: #FFFFFF; border: 1px solid #E6DFD3; border-radius: 16px; overflow: hidden; color: #23302B; text-decoration: none">
-<div style="position: relative; aspect-ratio: 16 / 9; background: #23302B"><iframe src="https://www.youtube-nocookie.com/embed/IjR2vX7Uvx4" title="Religião, cultura e subjetividade: introdução à psicanálise da religião" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin" style="position: absolute; inset: 0; width: 100%; height: 100%; border: 0"></iframe></div>
+<div style="position: relative; aspect-ratio: 16 / 9; background: #23302B"><button type="button" class="yt" data-id="IjR2vX7Uvx4" data-titulo="Religião, cultura e subjetividade: introdução à psicanálise da religião" aria-label="Reproduzir o vídeo: Religião, cultura e subjetividade: introdução à psicanálise da religião" style="position: absolute; inset: 0; width: 100%; height: 100%; border: 0; padding: 0; cursor: pointer; background: #23302B"><img src="img/yt-IjR2vX7Uvx4.jpg" alt="" loading="lazy" decoding="async" style="width: 100%; height: 100%; object-fit: cover; display: block"><span class="yt-play" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24"><path d="M8 5v14l11-7z" fill="#2E4A3A"/></svg></span></button></div>
 <div style="padding: 20px 22px 24px; display: flex; flex-direction: column; gap: 6px">
 <span style="font-size: 12px; letter-spacing: 0.1em; text-transform: uppercase; color: #8A5F1E; font-weight: 700">Minicurso</span>
 <span style="font-family: 'Lora', Georgia, serif; font-size: 20px; line-height: 1.35">Religião, cultura e subjetividade: introdução à psicanálise da religião</span>
@@ -259,7 +290,7 @@ h2{line-height:1.15!important}
 </div>
 </div>
 <div style="display: flex; flex-direction: column; background: #FFFFFF; border: 1px solid #E6DFD3; border-radius: 16px; overflow: hidden; color: #23302B; text-decoration: none">
-<div style="position: relative; aspect-ratio: 16 / 9; background: #23302B"><iframe src="https://www.youtube-nocookie.com/embed/6X1Z-uyUBK4" title="O tempo das sociedades" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin" style="position: absolute; inset: 0; width: 100%; height: 100%; border: 0"></iframe></div>
+<div style="position: relative; aspect-ratio: 16 / 9; background: #23302B"><button type="button" class="yt" data-id="6X1Z-uyUBK4" data-titulo="O tempo das sociedades" aria-label="Reproduzir o vídeo: O tempo das sociedades" style="position: absolute; inset: 0; width: 100%; height: 100%; border: 0; padding: 0; cursor: pointer; background: #23302B"><img src="img/yt-6X1Z-uyUBK4.jpg" alt="" loading="lazy" decoding="async" style="width: 100%; height: 100%; object-fit: cover; display: block"><span class="yt-play" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24"><path d="M8 5v14l11-7z" fill="#2E4A3A"/></svg></span></button></div>
 <div style="padding: 20px 22px 24px; display: flex; flex-direction: column; gap: 6px">
 <span style="font-size: 12px; letter-spacing: 0.1em; text-transform: uppercase; color: #8A5F1E; font-weight: 700">Tá Freud! · Episódio 04</span>
 <span style="font-family: 'Lora', Georgia, serif; font-size: 20px; line-height: 1.35">O tempo das sociedades</span>
@@ -273,7 +304,7 @@ h2{line-height:1.15!important}
 <div style="background: #FFFFFF; border: 1px solid #E6DFD3; border-radius: 20px; padding: 48px; display: flex; flex-direction: column; gap: 40px">
 <div style="display: flex; flex-wrap: wrap; gap: 48px; align-items: center">
 <div style="flex: 0 1 300px; display: flex; flex-direction: column; align-items: center; gap: 16px; text-align: center">
-<img src="img/circulo-logo.png" alt="Logo do Círculo de Estudos Psicanalíticos de Juiz de Fora" style="display: block; width: 100%; max-width: 280px; aspect-ratio: 300 / 312; object-fit: contain">
+<img src="img/circulo-logo.png" loading="lazy" decoding="async" alt="Logo do Círculo de Estudos Psicanalíticos de Juiz de Fora" style="display: block; width: 100%; max-width: 280px; aspect-ratio: 300 / 312; object-fit: contain">
 <span style="font-family: 'Lora', Georgia, serif; font-size: 18px; line-height: 1.35; color: #3A4641">Círculo de Estudos Psicanalíticos<br>de Juiz de Fora</span>
 </div>
 <div style="flex: 1 1 460px; display: flex; flex-direction: column; gap: 18px">
@@ -414,9 +445,10 @@ h2{line-height:1.15!important}
 </section>
 
 <footer style="max-width: 1120px; margin: 0 auto; padding: 28px 24px; font-size: 14px; color: #5E625C; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px">
-<img src="img/logo-completo.svg" alt="Vinícius Lara, psicanálise" style="display: block; height: 72px; width: auto">
+<img src="img/logo-completo.svg" loading="lazy" decoding="async" alt="Vinícius Lara, psicanálise" style="display: block; height: 72px; width: auto">
 <span>Membro do Círculo de Estudos Psicanalíticos de Juiz de Fora</span>
 </footer>
+<a class="wa-flutuante" href="https://wa.me/5532935024488" target="_blank" rel="noopener" aria-label="Conversar pelo WhatsApp"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 11.6a8.5 8.5 0 0 1-12.6 7.4L3.5 20.5l1.5-4.3A8.5 8.5 0 1 1 20.5 11.6z"></path><path d="M9 8.6c.2 2.9 2.6 5.4 5.6 5.8l1-1.3-1.8-.9-.8.8a4.6 4.6 0 0 1-2.4-2.4l.8-.8-.9-1.8z"></path></svg></a>
 </div>
 
 <script>
@@ -459,6 +491,34 @@ h2{line-height:1.15!important}
     var so=new IntersectionObserver(function(es){es.forEach(function(e){var l=links[e.target.id];if(!l)return;if(e.isIntersecting){Object.keys(links).forEach(function(k){links[k].classList.remove('ativo')});l.classList.add('ativo')}})},{rootMargin:'-45% 0px -50% 0px'});
     Object.keys(links).forEach(function(id){var s=document.getElementById(id);if(s)so.observe(s)});
   }
+})();
+</script>
+
+<script>
+(function(){
+  // carrega o player só quando a pessoa toca no vídeo
+  document.querySelectorAll('.yt').forEach(function(b){b.addEventListener('click',function(){
+    var f=document.createElement('iframe');
+    f.src='https://www.youtube-nocookie.com/embed/'+b.dataset.id+'?autoplay=1&rel=0';
+    f.title=b.dataset.titulo;f.allow='accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture';f.allowFullscreen=true;
+    f.referrerPolicy='strict-origin-when-cross-origin';f.style.cssText='position:absolute;inset:0;width:100%;height:100%;border:0';
+    b.replaceWith(f);
+  })});
+  // indicador "deslize" com pontinhos nas faixas de cartões
+  var celular=window.matchMedia('(max-width: 760px)');
+  ['#pesquisa','#videos','#cursos'].forEach(function(id){
+    var g=document.querySelector(id+' [style*="display: grid"]'); if(!g)return;
+    var n=g.children.length, dica=document.createElement('p'); dica.className='deslize';
+    var pts=''; for(var i=0;i<n;i++)pts+='<b'+(i?'':' class="on"')+'></b>';
+    dica.innerHTML='<i>'+pts+'</i><span>Deslize para ver mais</span>';
+    g.parentNode.insertBefore(dica,g.nextSibling);
+    var bs=dica.querySelectorAll('b');
+    g.addEventListener('scroll',function(){var w=g.children[0].getBoundingClientRect().width+14;var k=Math.min(n-1,Math.round(g.scrollLeft/w));bs.forEach(function(b,j){b.classList.toggle('on',j===k)})},{passive:true});
+  });
+  // botão de WhatsApp aparece depois do topo e some na seção de contato
+  var wa=document.querySelector('.wa-flutuante'), inicio=document.getElementById('inicio'), contato=document.getElementById('contato');
+  function ver(){var passou=inicio.getBoundingClientRect().bottom<0;var noContato=contato.getBoundingClientRect().top<window.innerHeight;wa.classList.toggle('mostra',passou&&!noContato)}
+  ver(); window.addEventListener('scroll',ver,{passive:true});
 })();
 </script>
 </body>
