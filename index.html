@@ -136,8 +136,41 @@ h2{line-height:1.15!important}
   .menu-aberto{overflow:hidden}
 }
 @media (max-width: 420px){
+  #livros [style*="padding: 22px"]{flex-direction:column!important}
+  #livros [style*="flex: 0 0 112px"]{flex:0 0 auto!important;width:84px}
+  #tafreud h2{font-size:32px!important;overflow-wrap:anywhere}
+  #contato a[style*="border-radius: 999px"]{white-space:nowrap;font-size:15px!important;padding:13px 16px!important}
+  #livros [style*="flex: 0 0 112px"]{flex-basis:72px!important}
+  #livros [style*="padding: 22px"]{gap:14px!important}
+  #livros a{white-space:normal!important;text-align:center}
   #formacao [style*="repeat(2, minmax(0, 1fr))"]{grid-template-columns:1fr!important}
   #tafreud [style*="minmax(320px"],#tafreud > div{grid-template-columns:1fr!important}
+}
+/* nenhuma grade estoura telas estreitas */
+[style*="minmax(300px, 1fr)"]{grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr))!important}
+[style*="minmax(320px, 1fr)"]{grid-template-columns:repeat(auto-fit,minmax(min(320px,100%),1fr))!important}
+/* livros: estante de 3 no computador, uma coluna larga no tablet */
+@media (min-width: 1001px){
+  #livros [style*="minmax(340px"]{grid-template-columns:repeat(3,minmax(0,1fr))!important}
+  #livros [style*="padding: 22px"]{flex-direction:column;align-items:stretch!important;gap:18px!important}
+  #livros [style*="flex: 0 0 112px"]{flex:0 0 auto!important;width:116px;align-self:flex-start}
+  #livros [style*="padding: 22px"] > div:last-child{flex:1 1 auto!important}
+  #livros [style*="padding: 22px"] a{margin-top:auto!important;position:relative;top:8px}
+}
+@media (min-width: 761px) and (max-width: 1000px){
+  #livros [style*="minmax(340px"]{grid-template-columns:1fr!important}
+  #livros [style*="padding: 22px"]{gap:24px!important}
+  #topo nav{padding-left:24px!important;padding-right:24px!important}
+  #topo nav > a img{height:40px!important}
+  .navlinks{gap:12px!important;font-size:13.5px!important;flex-wrap:nowrap!important}
+  .navlinks a{white-space:nowrap}
+  #topo nav{flex-wrap:nowrap!important;gap:20px!important}
+  #inicio{flex-wrap:nowrap!important;gap:36px!important;padding-top:56px!important;padding-bottom:64px!important}
+  #inicio > div:first-child{flex:1 1 auto!important;min-width:0}
+  #inicio > img{flex:0 0 38%!important;max-width:300px!important}
+  #inicio h1{font-size:52px!important}
+  #videos [style*="minmax(300px"]{grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:16px!important}
+  #formacao img{max-width:200px!important}
 }
 /* quem prefere menos movimento */
 @media (prefers-reduced-motion: reduce){
