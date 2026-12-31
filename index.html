@@ -44,6 +44,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
 section[id]{scroll-margin-top:84px}
 img,iframe{max-width:100%}
 #cursos p:empty{display:none}
+#livros a{white-space:nowrap}
 ::selection{background:#E0C08A;color:#23302B}
 a:focus-visible,button:focus-visible{outline:2px solid #B8863B;outline-offset:3px;border-radius:6px}
 
@@ -120,6 +121,11 @@ h2{line-height:1.15!important}
   #formacao h2{font-size:28px!important}
   #contato > div{padding:64px 20px!important}
   #contato h2{font-size:36px!important}
+  #livros{padding-top:64px!important}
+  #livros [style*="minmax(340px"]{grid-template-columns:1fr!important}
+  #livros [style*="padding: 22px"]{padding:18px!important;gap:16px!important}
+  #livros [style*="flex: 0 0 112px"]{flex-basis:84px!important}
+  #livros a{white-space:nowrap}
   #contato [style*="flex: 1 1 100%"] a{flex:1 1 140px;justify-content:center}
   section[style*="#2E4A3A"]:not([id]) > div{padding:48px 20px!important}
   section[style*="#2E4A3A"]:not([id]) p{font-size:23px!important}
@@ -184,6 +190,7 @@ h2{line-height:1.15!important}
 <a href="#videos" style="text-decoration: none">Vídeos</a>
 <a href="#formacao" style="text-decoration: none">Formação</a>
 <a href="#cursos" style="text-decoration: none">Cursos</a>
+<a href="#livros" style="text-decoration: none">Livros</a>
 <a href="#producao" style="text-decoration: none">Artigos</a>
 <a href="#contato" style="text-decoration: none">Contato</a>
 </div>
@@ -399,6 +406,44 @@ h2{line-height:1.15!important}
 </div>
 
 </div>
+</div>
+</section>
+
+<section id="livros" style="max-width: 1120px; margin: 0 auto; padding: 96px 24px 0">
+<p style="margin: 0 0 8px; font-size: 13px; letter-spacing: 0.12em; text-transform: uppercase; color: #8A5F1E; font-weight: 700">Publicações</p>
+<h2 style="margin: 0 0 40px; font-size: 40px; line-height: 1.15">Livros e capítulos</h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 20px">
+
+<div style="background: #FFFFFF; border: 1px solid #E6DFD3; border-radius: 16px; padding: 22px; display: flex; gap: 20px; align-items: flex-start">
+<div style="flex: 0 0 112px; aspect-ratio: 2 / 3; border-radius: 4px 8px 8px 4px; background: #23302B url(&#x27;img/capas/modern-spiritualism.jpg&#x27;); background-size: cover; background-position: center; box-shadow: 0 14px 24px -14px rgba(35, 48, 43, 0.6), inset 4px 0 0 rgba(0, 0, 0, 0.12); display: flex; align-items: flex-end; padding: 10px; box-sizing: border-box; color: #FAF7F2; font-family: 'Lora', Georgia, serif; font-size: 12px; line-height: 1.25"></div>
+<div style="flex: 1 1 0; min-width: 0; display: flex; flex-direction: column; gap: 6px">
+<span style="font-size: 12px; letter-spacing: 0.1em; text-transform: uppercase; color: #8A5F1E; font-weight: 700">Livro · 2023</span>
+<h3 style="margin: 0; font-size: 19px; line-height: 1.3">O Modern Spiritualism e sua relação com os cenários religioso e social norte-americanos no século XIX</h3>
+<p style="margin: 0; color: #4D5A54; font-size: 14px; line-height: 1.5">COSTA, Vinícius Lara da. Juiz de Fora: Editora UFJF / Selo Estudos de Religião, 2023. ISBN 978-65-89512-65-3.</p>
+<a href="https://www2.ufjf.br/ppcir/wp-content/uploads/sites/145/2023/04/O-MODERN-SPIRITUALISM-Vin%C3%ADcius-Lara-da-Costa.pdf" target="_blank" rel="noopener" style="align-self: flex-start; margin-top: 8px; background: #2E4A3A; color: #FFFFFF; text-decoration: none; padding: 10px 18px; border-radius: 999px; font-weight: 700; font-size: 14px">Baixar grátis (PDF) ↗</a>
+</div>
+</div>
+
+<div style="background: #FFFFFF; border: 1px solid #E6DFD3; border-radius: 16px; padding: 22px; display: flex; gap: 20px; align-items: flex-start">
+<div style="flex: 0 0 112px; aspect-ratio: 2 / 3; border-radius: 4px 8px 8px 4px; background: #23302B url(&#x27;img/capas/psicanalise-e-suas-praticas.jpg&#x27;); background-size: cover; background-position: center; box-shadow: 0 14px 24px -14px rgba(35, 48, 43, 0.6), inset 4px 0 0 rgba(0, 0, 0, 0.12); display: flex; align-items: flex-end; padding: 10px; box-sizing: border-box; color: #FAF7F2; font-family: 'Lora', Georgia, serif; font-size: 12px; line-height: 1.25"></div>
+<div style="flex: 1 1 0; min-width: 0; display: flex; flex-direction: column; gap: 6px">
+<span style="font-size: 12px; letter-spacing: 0.1em; text-transform: uppercase; color: #8A5F1E; font-weight: 700">Capítulo · 2026</span>
+<h3 style="margin: 0; font-size: 19px; line-height: 1.3">Entre o divã de Sísifo e o de Procusto: um esforço de aproximações conceituais entre Freud, Camus e a angústia do não fazer</h3>
+<p style="margin: 0; color: #4D5A54; font-size: 14px; line-height: 1.5">In: FARIA, A. (org.). A psicanálise e suas práticas: da ética da escuta à expansão civilizatória. Rio de Janeiro: Texto Território, 2026. p. 13-30. ISBN 978-65-83623-14-0.</p>
+<a href="https://www.amazon.com.br/dp/6583623145" target="_blank" rel="noopener" style="align-self: flex-start; margin-top: 8px; background: #2E4A3A; color: #FFFFFF; text-decoration: none; padding: 10px 18px; border-radius: 999px; font-weight: 700; font-size: 14px">Comprar na Amazon ↗</a>
+</div>
+</div>
+
+<div style="background: #FFFFFF; border: 1px solid #E6DFD3; border-radius: 16px; padding: 22px; display: flex; gap: 20px; align-items: flex-start">
+<div style="flex: 0 0 112px; aspect-ratio: 2 / 3; border-radius: 4px 8px 8px 4px; background: #23302B url(&#x27;img/capas/religiao-e-psicanalise-v2.jpg&#x27;); background-size: cover; background-position: center; box-shadow: 0 14px 24px -14px rgba(35, 48, 43, 0.6), inset 4px 0 0 rgba(0, 0, 0, 0.12); display: flex; align-items: flex-end; padding: 10px; box-sizing: border-box; color: #FAF7F2; font-family: 'Lora', Georgia, serif; font-size: 12px; line-height: 1.25"></div>
+<div style="flex: 1 1 0; min-width: 0; display: flex; flex-direction: column; gap: 6px">
+<span style="font-size: 12px; letter-spacing: 0.1em; text-transform: uppercase; color: #8A5F1E; font-weight: 700">Capítulo · 2026</span>
+<h3 style="margin: 0; font-size: 19px; line-height: 1.3">Um percurso histórico-reflexivo entre o progressismo e o retorno do recalcado no kardecismo brasileiro</h3>
+<p style="margin: 0; color: #4D5A54; font-size: 14px; line-height: 1.5">In: BINKOWSKI, G. I.; ABUMANSSUR, E. S.; SILVA, E. (orgs.). Religião e psicanálise: identidade como sintoma, religião como cena. São Paulo: Recriar, 2026. (Coleção Religião e Psicanálise, v. 2).</p>
+<a href="https://www.amazon.com.br/dp/6553723060" target="_blank" rel="noopener" style="align-self: flex-start; margin-top: 8px; background: #2E4A3A; color: #FFFFFF; text-decoration: none; padding: 10px 18px; border-radius: 999px; font-weight: 700; font-size: 14px">Comprar na Amazon ↗</a>
+</div>
+</div>
+
 </div>
 </section>
 
